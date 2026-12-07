@@ -1,290 +1,309 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J85XFTSBBR"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-J85XFTSBBR');
-</script>
-<!-- End Google Analytics -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teboho Molusi — ICT Specialist &amp; Systems Administrator</title>
-<meta name="description" content="Teboho Molusi — ICT Specialist, IT Consultant based in Mahikeng, South Africa.">
+<title>Teboho Molusi | ICT Specialist &amp; Systems Administrator</title>
+<meta name="description" content="Teboho Molusi: ICT Specialist and Systems Administrator with 6+ years in school IT. Microsoft 365, Entra ID, Intune, endpoint management and infrastructure. Based in Kimberley, open to Gauteng.">
+<meta property="og:title" content="Teboho Molusi | ICT Specialist &amp; Systems Administrator">
+<meta property="og:description" content="6+ years running IT inside South African schools: Microsoft 365, identity, endpoints and infrastructure.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tebohomolusi.github.io/">
+<meta name="theme-color" content="#060a08">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060a08'/%3E%3Cpath d='M9 11l5 5-5 5' fill='none' stroke='%2346e08a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 21h7' stroke='%2346e08a' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script>
-  /* Apply saved theme before first paint (no flash) and mark JS as available for reveal animations */
+  /* Apply saved theme before first paint, and mark JS as available for reveal animations */
   try {
     var t = localStorage.getItem('theme');
     if (t) document.documentElement.setAttribute('data-theme', t);
-    document.documentElement.classList.add('js');
   } catch (e) {}
+  document.documentElement.classList.add('js');
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a id="top"></a>
 <a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
 <div class="cursor-glow" aria-hidden="true"></div>
+
 <header id="site-header">
-  <div class="brand">
+  <a class="brand" href="#top" aria-label="Teboho Molusi, back to top">
     <span class="mark">TM</span>
-    <div>
-      <div class="name">TEBOHO MOLUSI</div>
-      <div class="tagline">ICT / SYSTEMS / INFRASTRUCTURE</div>
-    </div>
-  </div>
-  <nav id="site-nav">
+    <span class="brand-text">
+      <span class="name">Teboho Molusi</span>
+      <span class="tagline">ICT · Systems · Infrastructure</span>
+    </span>
+  </a>
+  <nav id="site-nav" aria-label="Main">
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#resume" class="resume-link">Resume</a></li>
+      <li><a href="#resume" class="resume-link">Resume</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
   <div class="header-right">
-    <button id="theme-toggle" aria-label="Toggle theme">[ light ]</button>
-    <button id="nav-toggle" aria-label="Toggle menu">[ ☰ ]</button>
+    <button id="theme-toggle" type="button" class="icon-btn" aria-label="Switch to light theme">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <button id="nav-toggle" type="button" class="icon-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
   </div>
 </header>
 
 <section class="hero" id="home">
   <canvas id="rain-canvas" aria-hidden="true"></canvas>
-  <div class="hero-grid"></div>
-  <div class="hero-glow"></div>
-  <div class="hero-scrim"></div>
+  <div class="hero-scrim" aria-hidden="true"></div>
   <div class="hero-layout wrap">
     <div class="hero-copy">
-      <span class="badge"><span class="dot"></span>Available for ICT Specialist &amp; Systems Administrator roles</span>
+      <span class="badge"><span class="dot"></span>Open to ICT Specialist &amp; Systems Administrator roles</span>
       <p class="prompt-line">root@teboho:~$ whoami</p>
-      <h1>Teboho <span>Molusi</span>.</h1>
-      <p class="typing-line" id="typing-line">&gt; ICT Support Specialist_</p>
-      <p class="pitch">Hands-on IT professional with 6+ years of experience across Microsoft 365, endpoint management, identity, networking, infrastructure, technical support and IT consultancy.</p>
+      <h1>Teboho Molusi</h1>
+      <p class="typing-line"><span class="sr-only">ICT Support Specialist, Systems Administrator, Microsoft 365 and Endpoint Specialist, IT Consultant</span><span id="typing-line" aria-hidden="true">&gt; ICT Support Specialist</span><span class="caret" aria-hidden="true">_</span></p>
+      <p class="pitch">Six years running IT inside South African schools. I build and secure Microsoft&nbsp;365 environments, manage device fleets, and keep the network and helpdesk steady so teaching doesn't stop.</p>
       <div class="cta-row">
-        <a href="#projects" class="btn btn-primary">Explore the work</a>
-        <a href="#contact" class="btn btn-ghost">Start a conversation</a>
+        <a href="#projects" class="btn btn-primary">See my work</a>
+        <a href="#contact" class="btn btn-tonal">Get in touch</a>
       </div>
-      <p class="location-line"><strong>Mahikeng, North West</strong> · open to relocation · full-time, contract, hybrid or remote</p>
+      <p class="location-line">Kimberley, Northern Cape · open to Gauteng relocation · full-time, contract, hybrid or remote</p>
     </div>
-    <aside class="stat-card" aria-label="Experience at a glance">
-      <div class="stat-head"><span>system.status</span><span class="live">● LIVE</span></div>
-      <div class="stat-row"><span>Education ICT</span><strong>6+ yrs</strong></div>
-      <div class="stat-row"><span>M365 environment</span><strong><span data-count-to="400">0</span> licences</strong></div>
-      <div class="stat-row"><span>Campuses supported</span><strong><span data-count-to="5">0</span>+</strong></div>
-      <div class="stat-row"><span>Devices administered</span><strong><span data-count-to="100">0</span>+</strong></div>
-      <div class="stat-row"><span>Professional focus</span><strong>M365 · Endpoint · Infrastructure</strong></div>
-    </aside>
+
+    <figure class="topology" aria-labelledby="topo-cap">
+      <canvas id="topology-canvas" role="img" aria-label="Interactive 3D map of the technologies I work with, grouped into identity, endpoints, servers, networking, cloud and web."></canvas>
+      <div class="topo-tip" id="topo-tip" hidden></div>
+      <figcaption id="topo-cap">
+        <span>stack.topology</span>
+        <span class="topo-hint">Drag to rotate · hover a node</span>
+      </figcaption>
+      <ul class="topo-legend" aria-label="Legend">
+        <li><i style="--c:var(--c-identity)"></i>Identity</li>
+        <li><i style="--c:var(--c-endpoint)"></i>Endpoints</li>
+        <li><i style="--c:var(--c-servers)"></i>Servers</li>
+        <li><i style="--c:var(--c-network)"></i>Network</li>
+        <li><i style="--c:var(--c-cloud)"></i>Cloud</li>
+        <li><i style="--c:var(--c-web)"></i>Web</li>
+      </ul>
+    </figure>
   </div>
 </section>
 
-<div class="tech-ribbon" aria-hidden="true">
-  <div class="ribbon-track">
-    <span>UBUNTU SERVER</span><i>✦</i><span>MICROSOFT 365</span><i>✦</i><span>ENTRA ID</span><i>✦</i><span>INTUNE</span><i>✦</i><span>WINDOWS SERVER</span><i>✦</i><span>HYPER-V</span><i>✦</i><span>NETWORKING</span><i>✦</i><span>EDTECH</span><i>✦</i>
-    <span>UBUNTU SERVER</span><i>✦</i><span>MICROSOFT 365</span><i>✦</i><span>ENTRA ID</span><i>✦</i><span>INTUNE</span><i>✦</i><span>WINDOWS SERVER</span><i>✦</i><span>HYPER-V</span><i>✦</i><span>NETWORKING</span><i>✦</i><span>EDTECH</span><i>✦</i>
+<section class="stats-band" aria-label="At a glance">
+  <div class="wrap stats-grid">
+    <div class="stat"><strong><span data-count-to="6">6</span>+</strong><span>years in school ICT</span></div>
+    <div class="stat"><strong><span data-count-to="410" data-count-from="8">410</span></strong><span>Microsoft 365 licences, scaled from 8</span></div>
+    <div class="stat"><strong><span data-count-to="100">100</span>+</strong><span>Apple devices across five campuses</span></div>
+    <div class="stat"><strong><span data-count-to="37">37</span></strong><span>staff accounts provisioned</span></div>
   </div>
-</div>
+</section>
 
 <main class="wrap" id="main">
 
   <section id="about" class="section reveal">
-    <p class="eyebrow">01 — About</p>
+    <p class="eyebrow"># about</p>
     <h2>Infrastructure is only useful when people can rely on it.</h2>
     <div class="about-grid">
       <div class="prose">
-        <p>I’m an ICT Specialist with 6+ years of hands-on experience across IT support, Microsoft 365, endpoint management, and infrastructure. My experience includes Entra ID, Intune, Active Directory, Windows Server, networking, and technical support across education and small-business environments.</p>
-        <p>At Kimberley Girls’ High School, I was the sole on-site ICT resource, supporting a 400-licence Microsoft 365 environment while managing identity, endpoints, infrastructure, and connectivity.</p>
-        <p>Previously, at St Patrick’s CBC, I supported a multi-campus IT environment spanning Windows, Apple, and network infrastructure, including JAMF Pro-managed devices.</p>
-        <p>I also run EdiVision24 Technologies, providing IT, Microsoft 365, and web services to schools and SMEs.</p>
-        <p>I’m now focused on IT Support, ICT, Systems Administration, Microsoft 365, and Endpoint Infrastructure opportunities, with a particular interest in building toward broader systems and infrastructure responsibilities.</p>
-        <p>IT isn’t only about configuring technology - it’s about users, reliability, documentation, security, and staying calm when things break at the worst possible time.</p>
+        <p>I'm an ICT specialist who has spent my career inside schools, usually as the person everyone calls when something stops working. I moved from general IT support into school ICT and grew into work across identity, endpoint management, infrastructure and education technology.</p>
+        <p>I started in IT at IIE Rosebank College in Pretoria, where I studied IT Support Services in 2015 and then volunteered in the college's IT department. From there I spent almost five years at St&nbsp;Patrick's&nbsp;CBC supporting a multi-campus Apple fleet and network, then became the sole on-site ICT Specialist at Kimberley Girls' High School.</p>
+        <p>Alongside employment, I founded EdiVision24 Technologies in 2019, providing IT and web consultancy to schools and small businesses.</p>
+        <p>IT isn't only configuring technology. It is users, reliability, documentation, security, and staying calm when something breaks at the worst possible time.</p>
         <p class="philosophy">// experience built, not claimed.</p>
       </div>
-      <div class="fact-list">
-        <div><span>Location</span><strong>Mahikeng, North West</strong></div>
-        <div><span>Availability</span><strong>Open to opportunities</strong></div>
-        <div><span>Relocation</span><strong>Open to relocation</strong></div>
-        <div><span>Experience</span><strong>6+ years · School ICT / IT</strong></div>
-        <div><span>Education</span><strong>IT Support Services</strong></div>
-        <div><span>Environment</span><strong>Education · SME · Consultancy</strong></div>
-        <div><span>Work style</span><strong>On-site · Hybrid · Remote</strong></div>
-        <div><span>Interests</span><strong>Football · PC Building · Home Lab · AI </strong></div>
-      </div>
+      <dl class="fact-list">
+        <div><dt>Location</dt><dd>Kimberley, Northern Cape</dd></div>
+        <div><dt>Relocation</dt><dd>Open to Gauteng</dd></div>
+        <div><dt>Availability</dt><dd>Open to opportunities</dd></div>
+        <div><dt>Experience</dt><dd>6+ years in school ICT</dd></div>
+        <div><dt>Environments</dt><dd>Education · SME · Consultancy</dd></div>
+        <div><dt>Work style</dt><dd>On-site · Hybrid · Remote</dd></div>
+        <div><dt>Interests</dt><dd>Football · PC building · Home lab · AI agents</dd></div>
+      </dl>
     </div>
   </section>
 
   <section id="experience" class="section reveal">
-    <p class="eyebrow">02 — History</p>
+    <p class="eyebrow"># experience</p>
     <h2>Experience</h2>
-    <div class="timeline">
-      <article class="timeline-item">
-        <time>2019 — Present</time>
-        <div>
-          <h3>IT Consultant</h3>
+    <ol class="timeline">
+      <li class="timeline-item">
+        <time>2019 – Present</time>
+        <div class="tl-body">
+          <h3>Founder &amp; IT Consultant</h3>
           <span class="org">EdiVision24 Technologies</span>
           <ul>
-            <li>Provide IT support, Microsoft 365 administration and web services for schools and SMEs.</li>
-            <li>Maintain ongoing website support and maintenance relationships with independent schools.</li>
-            <li>Develop practical digital-readiness solutions for township and rural SMMEs.</li>
+            <li>IT support, Microsoft 365 setup and website delivery for schools and SMEs.</li>
+            <li>Ongoing website maintenance relationships with independent schools.</li>
+            <li>Developing a Digital Readiness Programme concept for township and rural SMMEs.</li>
           </ul>
         </div>
-      </article>
-      <article class="timeline-item">
-        <time>Nov 2024 — Jan 2026</time>
-        <div>
+      </li>
+      <li class="timeline-item">
+        <time>Nov 2024 – Jan 2026</time>
+        <div class="tl-body">
           <h3>ICT Specialist</h3>
           <span class="org">Kimberley Girls' High School</span>
           <ul>
-            <li>Served as the sole on-site ICT resource, supporting a Microsoft 365 environment that grew from 8 to 400 licences.</li>
-            <li>Managed identity, access, licensing, Conditional Access, MFA and endpoint administration.</li>
-            <li>Implemented Ubuntu Server file sharing to improve access to SA-SAMS resources.</li>
-            <li>Supported a growing service environment, with monthly support activity increasing from 7 to 100+ tickets, alongside a 52-unit hardware audit.</li>
+            <li>Sole on-site ICT resource. Created the Microsoft 365 tenant for kghs.co.za and, with another technician, migrated mailboxes from external hosting, configuring MX, Autodiscover and SPF records.</li>
+            <li>Scaled licensing from 8 to 410 A3 Education licences (400 student, 10 faculty) and provisioned 37 staff and educator accounts.</li>
+            <li>Implemented Conditional Access alongside Intune and MFA.</li>
+            <li>Deployed an Ubuntu Server file share that improved SA-SAMS access and reduced drive-mapping issues.</li>
+            <li>Ticket volume grew from 7 to 100+ over the year; completed a hardware write-off audit of 52 units.</li>
           </ul>
         </div>
-      </article>
-      <article class="timeline-item">
-        <time>Jan 2020 — Sept 2024</time>
-        <div>
-          <h3>IT Support Technician &amp; Innovation Specialist</h3>
+      </li>
+      <li class="timeline-item">
+        <time>Jan 2020 – Sept 2024</time>
+        <div class="tl-body">
+          <h3>IT Support Administrator &amp; Innovation Specialist</h3>
           <span class="org">St Patrick's CBC</span>
           <ul>
-            <li>Supported IT operations across five campuses, including 100+ iPads and Apple TVs managed through JAMF Pro and Apple Configurator.</li>
-            <li>Supported FortiGate, Aruba networking, wireless infrastructure and CCTV systems.</li>
-            <li>Completed a high-school computer-lab SSD upgrade in collaboration with the IT Manager.</li>
-            <li>Established a Coding & Robotics programme covering Micro: bit, LEGO EV3, drones, and Minecraft Education.</li>
+            <li>Managed 100+ iPads and Apple TVs across five campuses with JAMF Pro and Apple Configurator: deployment, configuration, certificates, updates and device lifecycle.</li>
+            <li>Administered Active Directory accounts on Windows Server 2019 and supported Microsoft 365 Education accounts and licensing.</li>
+            <li>Supported FortiGate firewalls, Aruba wireless and switching, and CCTV across multiple campus buildings.</li>
+            <li>Completed a high-school computer-lab SSD upgrade with the IT Manager (2023).</li>
+            <li>Piloted Microsoft Teams for Education and supported the move from Edu Admin to Engage.</li>
+            <li>Founded the Coding and Robotics programme: Micro:bit, LEGO EV3, drone programming and Minecraft Education.</li>
           </ul>
         </div>
-      </article>
-      <article class="timeline-item">
-        <time>Feb 2016 — Feb 2017</time>
-        <div>
+      </li>
+      <li class="timeline-item">
+        <time>Feb 2016 – Feb 2017</time>
+        <div class="tl-body">
           <h3>ICT Support Volunteer</h3>
           <span class="org">IIE Rosebank College, Pretoria CBD</span>
           <ul>
-            <li>Assisted the IT department with desktop hardware, software, student access cards and connectivity support.</li>
+            <li>Assisted the college's IT department with desktop hardware, software, student access cards and connectivity support.</li>
             <li>Supported computer labs, workstation maintenance and device deployments for staff and students.</li>
           </ul>
         </div>
-      </article>
-    </div>
+      </li>
+    </ol>
   </section>
 
   <section id="skills" class="section reveal">
-    <p class="eyebrow">03 — Skills</p>
+    <p class="eyebrow"># skills</p>
     <h2>What I bring</h2>
     <div class="cap-grid">
-      <article><span class="tag">identity &amp; access</span>
+      <article class="surface tilt"><span class="tag" style="--c:var(--c-identity)">identity &amp; access</span>
         <h3>Microsoft 365 &amp; Entra ID</h3>
-        <p>Licensing, provisioning, Entra ID, Conditional Access, MFA, Intune and Microsoft 365 administration.</p>
+        <p>Tenant setup, licensing, provisioning, Conditional Access, MFA, Intune, and mail migration with DNS (MX, SPF, Autodiscover).</p>
       </article>
-      <article><span class="tag">endpoint management</span>
-        <h3>Device Management</h3>
-        <p>Intune, JAMF Pro, Apple Configurator, Windows endpoint administration and hardware lifecycle management.</p>
+      <article class="surface tilt"><span class="tag" style="--c:var(--c-endpoint)">endpoint management</span>
+        <h3>Device management</h3>
+        <p>JAMF Pro, Apple Configurator, Windows endpoint administration and hardware lifecycle, including audits and write-offs.</p>
       </article>
-      <article><span class="tag">infrastructure</span>
-        <h3>Networking &amp; Security</h3>
-        <p>FortiGate, Aruba, wireless infrastructure, CCTV, Ubuntu Server and hands-on infrastructure troubleshooting.</p>
+      <article class="surface tilt"><span class="tag" style="--c:var(--c-network)">infrastructure</span>
+        <h3>Networking &amp; security</h3>
+        <p>FortiGate, Aruba and TP-Link switching, wireless, CCTV, Ubuntu Server and Windows Server, plus everyday troubleshooting.</p>
       </article>
-      <article><span class="tag">it operations</span>
-        <h3>Support &amp; Documentation</h3>
-        <p>Technical support, ticket handling, incident resolution, deployments, audits, documentation and operational discipline.</p>
+      <article class="surface tilt"><span class="tag" style="--c:var(--c-servers)">it operations</span>
+        <h3>Support &amp; documentation</h3>
+        <p>Ticket handling, incident resolution, deployments, audits and documentation that the next person can actually use.</p>
       </article>
-      <article><span class="tag">client &amp; Web delivery</span>
-        <h3>Consulting &amp; Web</h3>
-        <p>Ongoing IT support and web maintenance for schools and SMEs, including website retainers, WordPress/WooCommerce delivery, Microsoft 365 support and practical digital solutions.</p>
+      <article class="surface tilt"><span class="tag" style="--c:var(--c-web)">client &amp; web delivery</span>
+        <h3>Consulting &amp; web</h3>
+        <p>WordPress and WooCommerce builds and maintenance, and practical IT consultancy for schools and small businesses.</p>
       </article>
-      <article><span class="tag">education ict</span>
-        <h3>EdTech Programmes</h3>
-        <p>Coding and robotics, Minecraft Education, Micro: bit, LEGO EV3 and classroom technology.</p>
+      <article class="surface tilt"><span class="tag" style="--c:var(--c-cloud)">education ict</span>
+        <h3>EdTech programmes</h3>
+        <p>Coding and robotics with Micro:bit, LEGO EV3, drones and Minecraft Education, and classroom technology rollouts.</p>
       </article>
     </div>
 
     <h3 class="sub-head">Technical stack</h3>
     <div class="stack">
-      <div><label>Operating systems</label>
-        <p><span>Windows 11</span><span>Windows 10</span><span>Windows Server 2022</span><span>Ubuntu Server</span><span>macOS / Apple</span></p>
+      <div><h4>Operating systems</h4>
+        <p><span>Windows 11</span><span>Windows 10</span><span>Windows Server 2019</span><span>Windows Server 2022</span><span>Ubuntu Server</span><span>macOS / iPadOS</span></p>
       </div>
-      <div><label>Identity &amp; Directory</label>
-        <p><span>Active Directory</span><span>Microsoft Entra ID</span><span>Entra Connect</span><span>MFA</span></p>
+      <div><h4>Identity &amp; directory</h4>
+        <p><span>Active Directory</span><span>Microsoft Entra ID</span><span>Entra Connect</span><span>Conditional Access</span><span>MFA</span></p>
       </div>
-      <div><label>Endpoint Management</label>
+      <div><h4>Endpoint management</h4>
         <p><span>Microsoft Intune</span><span>JAMF Pro</span><span>Apple Configurator</span></p>
       </div>
-      <div><label>Networking</label>
-        <p><span>TCP/IP</span><span>DNS</span><span>DHCP</span><span>Aruba</span><span>TP-Link</span><span>FortiGate</span></p>
+      <div><h4>Networking</h4>
+        <p><span>TCP/IP</span><span>DNS</span><span>DHCP</span><span>FortiGate</span><span>Aruba</span><span>TP-Link</span></p>
       </div>
-      <div><label>Cloud &amp; Productivity</label>
-        <p><span>Microsoft 365</span><span>Exchange Online</span><span>Teams</span><span>Office 365</span></p>
+      <div><h4>Cloud &amp; productivity</h4>
+        <p><span>Microsoft 365</span><span>Exchange Online</span><span>Teams</span></p>
       </div>
-      <div><label>Cloud — building toward</label>
-        <p><span>Microsoft Azure</span><span>Azure CLI</span><span>Azure PowerShell</span><span>Resource Groups</span><span>VNets</span></p>
+      <div><h4>Cloud, building toward</h4>
+        <p class="learning"><span>Microsoft Azure</span><span>Azure CLI</span><span>Azure PowerShell</span><span>Resource groups</span><span>VNets</span></p>
       </div>
-      <div><label>Virtualization &amp; Infrastructure</label>
-        <p><span>Proxmox VE</span><span>Hyper-V</span><span>VirtualBox</span></p>
+      <div><h4>Virtualisation</h4>
+        <p><span>Hyper-V</span><span>Proxmox VE</span><span>VirtualBox</span></p>
       </div>
-      <div><label>Support tools</label>
-        <p><span>SpiceWorks</span><span>Freshdesk</span><span>Technical Troubleshooting</span><span>Command Line</span><span>Git / GitHub</span><span>Remote Support</span></p>
+      <div><h4>Support tools</h4>
+        <p><span>Spiceworks</span><span>Freshdesk</span><span>Remote support</span><span>Command line</span><span>Git / GitHub</span></p>
       </div>
-      <div><label>Web &amp; Development</label>
-        <p><span>WordPress</span><span>Elementor</span><span>WooCommerce</span><span>HTML / CSS</span><span>JavaScript</span></p>
+      <div><h4>Web &amp; development</h4>
+        <p><span>WordPress</span><span>Elementor</span><span>WooCommerce</span><span>HTML / CSS</span><span>JavaScript</span><span>SQL</span><span>Python</span></p>
       </div>
     </div>
   </section>
 
   <section id="projects" class="section reveal">
-    <p class="eyebrow">04 — Key contributions</p>
+    <p class="eyebrow"># projects</p>
     <h2>Selected work</h2>
 
-    <article class="case-card featured">
-      <div class="meta">independent school · Microsoft 365 / Entra ID / Ubuntu · 2024-2026</div>
-      <h3>Kimberley Girls' High School — Microsoft 365 & infrastructure</h3>
-      <p>As the school's sole on-site ICT resource, I worked across identity, access, licensing, provisioning, Conditional Access, endpoint management, connectivity and file services.</p>
+    <article class="case-card featured surface tilt">
+      <div class="meta">high school · microsoft 365 / entra id / ubuntu · 2024–2026</div>
+      <h3>Kimberley Girls' High School: Microsoft 365 built from scratch</h3>
+      <p>As the school's only on-site ICT resource, I created the tenant, migrated the mail, and put identity, licensing, Conditional Access and file services on a solid footing.</p>
       <div class="metric-row">
-        <div><strong data-count-to="400" data-count-from="8">8</strong><small>M365 licences</small></div>
-        <div><strong data-count-to="37">0</strong><small>staff mailboxes migrated</small></div>
-        <div><strong data-count-to="100" data-suffix="+">0+</strong><small>monthly support tickets</small></div>
-        <div><strong data-count-to="52">0</strong><small>hardware units audited</small></div>
+        <div><strong data-count-to="410" data-count-from="8">410</strong><small>M365 licences, from 8</small></div>
+        <div><strong data-count-to="37">37</strong><small>accounts provisioned</small></div>
+        <div><strong data-count-to="100" data-suffix="+">100+</strong><small>tickets over the year, from 7</small></div>
+        <div><strong data-count-to="52">52</strong><small>units in write-off audit</small></div>
       </div>
     </article>
 
-    <article class="case-card">
-      <div class="meta">independent school · Apple / networking / CCTV · 2020-2024</div>
-      <h3>St Patrick's CBC — Multi-campus IT support</h3>
-      <p>Supported IT operations across five campuses, including a 100+ device Apple fleet, JAMF Pro, FortiGate and Aruba infrastructure, CCTV, computer-lab hardware upgrades, and Coding & Robotics technology.</p>
-    </article>
+    <div class="case-pair">
+      <article class="case-card surface tilt">
+        <div class="meta">independent school · apple / networking / cctv · 2020–2024</div>
+        <h3>St Patrick's CBC: multi-campus devices and infrastructure</h3>
+        <p>A 100+ device Apple fleet across five campuses, FortiGate and Aruba infrastructure, CCTV, a lab SSD upgrade and the Coding and Robotics programme.</p>
+      </article>
+      <article class="case-card surface tilt">
+        <div class="meta">consulting · wordpress / woocommerce · ongoing</div>
+        <h3>EdiVision24: IT and web delivery</h3>
+        <p>Ongoing IT support and website maintenance for schools and SMEs, on monthly retainers.</p>
+      </article>
+    </div>
 
-    <article class="case-card">
-      <div class="meta">consulting · WordPress / WooCommerce · ongoing</div>
-      <h3>EdiVision24 — IT & Web Delivery</h3>
-      <p>Ongoing IT support and web maintenance for schools and SMEs, including website retainers, WordPress/WooCommerce delivery, Microsoft 365 support, and practical digital solutions.</p>
+    <article class="case-card surface tilt">
+      <div class="meta">python · ai agent security · research prototype · <a href="https://github.com/tebohomolusi/agentguard-mvp" target="_blank" rel="noopener noreferrer">view on github ↗</a></div>
+      <h3>AgentGuard</h3>
+      <p>A small Python policy-evaluation library. Given an AI agent's declared identity and authorised scope, it decides whether a proposed action should be allowed, blocked or escalated, and logs every decision to an audit trail.</p>
     </article>
 
     <div class="lab-heading">
       <h3 class="sub-head">Home lab</h3>
-      <span class="status-chip"><i></i> HANDS-ON LAB</span>
+      <span class="status-chip"><i></i>hands-on lab</span>
     </div>
-    <p class="section-note">A working environment for infrastructure practice and technologies I am actively building toward. The panel below is a static snapshot of the lab configuration, not a live connection.</p>
+    <p class="section-note">Where I practise infrastructure work and the technologies I'm building toward. The panel is a static summary of the lab's configuration, not a live connection.</p>
 
     <div class="lab-terminal" role="group" aria-label="Home lab configuration summary">
       <div class="terminal-head">
         <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
         <strong>teboho@homelab:~</strong>
-        <span>STATIC SNAPSHOT</span>
+        <span>static snapshot</span>
       </div>
       <div class="terminal-body">
         <p><b>hypervisor</b><span>Hyper-V</span></p>
         <p><b>domain</b><span>EDIVISION24.LOCAL</span></p>
         <p><b>network</b><span>LAB-INTERNAL · 192.168.1.x</span></p>
         <p><b>dc01</b><span>Windows Server 2022 · AD DS · DNS</span></p>
-        <p><b>cl01</b><span>Windows 11 Enterprise · Domain-joined</span></p>
+        <p><b>cl01</b><span>Windows 11 Enterprise · domain-joined</span></p>
       </div>
     </div>
 
@@ -293,84 +312,84 @@
         <h4>Hands-on</h4>
         <p><i></i>Windows Server 2022 / AD DS</p>
         <p><i></i>DNS</p>
-        <p><i></i>Windows 11 Hyper-V lab</p>
         <p><i></i>Hyper-V virtualisation</p>
-        <p><i></i>Azure CLI — resource groups &amp; VNets</p>
+        <p><i></i>Windows 11 domain-joined client</p>
+        <p><i></i>Azure CLI: resource groups &amp; VNets</p>
       </div>
       <div class="lab-col roadmap">
         <h4>Building / studying</h4>
-        <p><i></i>AZ-104 — Azure Administrator</p>
-        <p><i></i>MD-102 — Endpoint Administrator</p>
+        <p><i></i>AZ-104: Azure Administrator</p>
+        <p><i></i>MD-102: Endpoint Administrator</p>
         <p><i></i>Hybrid identity via Entra Connect</p>
         <p><i></i>Intune endpoint administration</p>
       </div>
     </div>
 
-    <div class="rd-note"><strong>R&amp;D — EDI Vision Arcade Table:</strong> An early-stage educational computing and robotics concept currently in research and planning. Technical details are intentionally limited while the concept develops.</div>
+    <div class="rd-note"><strong>R&amp;D: EDI Vision Arcade Table.</strong> An early-stage educational computing and robotics concept. Still in research and planning, so details are intentionally limited for now.</div>
 
-    <div class="gallery-card">
+    <a class="gallery-card surface tilt" href="gallery.html">
       <div>
-        <h3>The Workshop Record</h3>
-        <p>3D prints, robotics sessions and classroom builds - practical experiments and projects behind the portfolio.</p>
+        <h3>The workshop record</h3>
+        <p>3D prints, robotics sessions and classroom builds: the photos behind this portfolio.</p>
       </div>
-      <a href="gallery.html" class="btn btn-primary">Explore the gallery →</a>
-    </div>
+      <span class="btn btn-primary" aria-hidden="true">Open the gallery</span>
+    </a>
   </section>
 
   <section id="certifications" class="section reveal">
-    <p class="eyebrow">05 — Credentials</p>
+    <p class="eyebrow"># certifications</p>
     <h2>Qualifications &amp; recognition</h2>
     <div class="cred-cols">
-      <div>
-        <h3>Completed</h3>
-        <p><b>CompTIA A+</b><small>CompTIA · Passed</small></p>
-        <p><b>Huawei Cloud Computing Certification</b><small>Huawei · Passed</small></p>
-        <p><b>Introduction to Cybersecurity</b><small>Cisco Networking Academy · Passed</small></p>
-        <p><b>Certificate in Software Development</b><small>Power Learn Project· 2023–24</small></p>
-        <p><b>LFS101: Introduction to Linux</b><small>The Linux Foundation · <a href="https://www.credly.com/badges/809aaf9c-2e5a-4cbd-a3f5-497d172d84af/public_url" target="_blank" rel="noopener noreferrer">view on Credly →</a></small></p>
+      <div class="surface cred-col">
+        <h3>Certified</h3>
+        <p><b>CompTIA A+</b><small>CompTIA</small></p>
+        <p><b>LFS101: Introduction to Linux</b><small>The Linux Foundation · 2026 · <a href="https://www.credly.com/badges/809aaf9c-2e5a-4cbd-a3f5-497d172d84af/public_url" target="_blank" rel="noopener noreferrer">verify on Credly ↗</a></small></p>
+        <p><b>SQL (Basic)</b><small>HackerRank · 2026 · <a href="https://www.hackerrank.com/certificates/0b90635d5488" target="_blank" rel="noopener noreferrer">verify ↗</a></small></p>
+        <p><b>Certificate of Achievement in Software Development</b><small>Power Learn Project · 2023–24</small></p>
+        <p><b>Huawei Cloud Computing Certification</b><small>Huawei</small></p>
+        <p><b>Introduction to Cybersecurity</b><small>Cisco Networking Academy</small></p>
       </div>
-      <div>
-        <h3>Current Recognition</h3>
-        <p><b>Gemini Certified Educator</b><small>Google · Aug 2026 – Aug 2029</small></p>
-        <p><b>Microsoft Innovative Educator Expert</b><small>Microsoft · 2022–23 · 2023–24 · 2024–25</small></p>
+      <div class="surface cred-col">
+        <h3>Recognition</h3>
+        <p><b>Gemini Certified Educator</b><small>Google · valid Aug 2026 – Aug 2029</small></p>
+        <p><b>Microsoft Innovative Educator Expert</b><small>Microsoft · 2022–23, 2023–24, 2024–25</small></p>
         <p><b>Minecraft Education Ambassador</b><small>Microsoft</small></p>
       </div>
-      <div>
+      <div class="surface cred-col">
         <h3>In progress</h3>
-        <p><b>Azure Administrator Associate (AZ-104)</b><small>Microsoft · Preparing</small></p>
-        <p><b>Endpoint Administrator (MD-102)</b><small>Microsoft · Preparing</small></p>
-        <p><b>Network+</b><small>CompTIA · Preparing</small></p>
-        <p><b>Workspace for Education Fundamentals</b><small>Google · In progress</small></p>
+        <p><b>AZ-104: Azure Administrator</b><small>Microsoft · studying</small></p>
+        <p><b>MD-102: Endpoint Administrator</b><small>Microsoft · training complete, exam pending</small></p>
+        <p><b>SC-401: Information Security Administrator</b><small>Microsoft · training complete (Mecer Inter-Ed), exam pending</small></p>
+        <p><b>CompTIA Network+</b><small>CompTIA · studying</small></p>
+        <p><b>Google Workspace for Education Fundamentals</b><small>Google · in progress</small></p>
       </div>
     </div>
   </section>
 
   <section id="resume" class="section reveal">
-    <p class="eyebrow">06 — Resume</p>
+    <p class="eyebrow"># resume</p>
     <h2>Resume</h2>
-    <div class="resume-card">
+    <div class="resume-card surface">
       <div>
         <h3>Professional CV</h3>
-        <p>My latest professional CV is available as a PDF. You can view or download it below, or get in touch directly.</p>
+        <p>My latest CV as a PDF, or ask and I'll send it directly.</p>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" id="resume-download" href="resume/Teboho-Molusi-CV-IT_Specialist.pdf" download>Download PDF</a>
-        <a class="btn btn-ghost" href="mailto:molusiteboho@gmail.com?subject=Resume%20request">Email instead</a>
+        <a class="btn btn-primary" id="resume-download" href="resume/Teboho_Molusi_ICT_ Professional_CV_2026.pdf" download>Download PDF</a>
+        <a class="btn btn-tonal" href="mailto:molusiteboho@gmail.com?subject=CV%20request">Email me instead</a>
       </div>
     </div>
   </section>
 
   <section id="contact" class="section reveal">
-    <p class="eyebrow">07 — Get in touch</p>
+    <p class="eyebrow"># contact</p>
     <h2>Let's connect</h2>
-    <p class="contact-intro">
-
-    <p>Open to ICT Specialist, IT Support, Systems Administration, Microsoft 365 and Endpoint Infrastructure opportunities. Based in Mahikeng and open to relocation, with experience supporting users, infrastructure and technology environments across education and small-business settings.</p>
+    <p class="contact-intro">Open to ICT Specialist, Systems Administrator and IT Support roles, in Gauteng or remote. Email is the quickest way to reach me.</p>
     <div class="contact-grid">
-      <a href="mailto:molusiteboho@gmail.com"><span>email</span><strong>molusiteboho@gmail.com</strong></a>
-      <a href="tel:+27607941597"><span>phone</span><strong>060 794 1597</strong></a>
-      <a href="https://www.linkedin.com/in/teboho-molusi/" target="_blank" rel="noopener"><span>linkedin</span><strong>/in/teboho-molusi</strong></a>
-      <a href="https://github.com/tebohomolusi" target="_blank" rel="noopener"><span>github</span><strong>/tebohomolusi</strong></a>
+      <a class="surface" href="mailto:molusiteboho@gmail.com"><span>email</span><strong>molusiteboho@gmail.com</strong></a>
+      <a class="surface" href="tel:+27607941597"><span>phone</span><strong>060 794 1597</strong></a>
+      <a class="surface" href="https://www.linkedin.com/in/teboho-molusi/" target="_blank" rel="noopener noreferrer"><span>linkedin</span><strong>/in/teboho-molusi</strong></a>
+      <a class="surface" href="https://github.com/tebohomolusi" target="_blank" rel="noopener noreferrer"><span>github</span><strong>/tebohomolusi</strong></a>
     </div>
   </section>
 
@@ -379,8 +398,8 @@
 <footer>
   <div class="footer-inner">
     <span>© <span id="year">2026</span> Teboho Molusi</span>
-    <span>ICT Specialist / IT Consultant</span>
-    <a href="#top" class="back-top">↑ Back to top</a>
+    <span>ICT Specialist · Systems Administrator · IT Consultant</span>
+    <a href="#top" class="back-top">Back to top ↑</a>
   </div>
 </footer>
 
